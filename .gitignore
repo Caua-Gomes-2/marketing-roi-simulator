@@ -1,0 +1,13 @@
+# Ambiente virtual
+.venv/
+
+# Configurações do PyCharm
+.idea/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Dados (não versionar)
+data/raw/
+data/processed/
